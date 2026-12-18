@@ -4,7 +4,7 @@ export const LEVELS = [
     id: "easy",
     name: "سهل",
     points: 10,
-    seconds: 15,
+    seconds: 30,
     questions: [
       {
         id: "e1",
@@ -63,31 +63,56 @@ export const LEVELS = [
       {
         id: "e10",
         text: "مين الخليفة الأول بعد النبي ﷺ؟",
-        options: ["علي بن أبي طالب", "عمر بن الخطاب", "أبو بكر الصديق", "عثمان بن عفان"],
+        options: [
+          "علي بن أبي طالب",
+          "عمر بن الخطاب",
+          "أبو بكر الصديق",
+          "عثمان بن عفان",
+        ],
         correctIndex: 2,
       },
       {
         id: "e11",
         text: "مين الخليفة الثاني؟",
-        options: ["علي بن أبي طالب", "عمر بن الخطاب", "أبو بكر الصديق", "عثمان بن عفان"],
+        options: [
+          "علي بن أبي طالب",
+          "عمر بن الخطاب",
+          "أبو بكر الصديق",
+          "عثمان بن عفان",
+        ],
         correctIndex: 1,
       },
       {
         id: "e12",
         text: "مين الخليفة التالت؟",
-        options: ["علي بن أبي طالب", "أبو بكر الصديق", "عثمان بن عفان", "عمر بن الخطاب"],
+        options: [
+          "علي بن أبي طالب",
+          "أبو بكر الصديق",
+          "عثمان بن عفان",
+          "عمر بن الخطاب",
+        ],
         correctIndex: 2,
       },
       {
         id: "e13",
         text: "مين الخليفة الرابع؟",
-        options: ["علي بن أبي طالب", "عثمان بن عفان", "أبو بكر الصديق", "عمر بن الخطاب"],
+        options: [
+          "علي بن أبي طالب",
+          "عثمان بن عفان",
+          "أبو بكر الصديق",
+          "عمر بن الخطاب",
+        ],
         correctIndex: 0,
       },
       {
         id: "e14",
         text: "مين الصحابي الملقّب بسيف الله المسلول؟",
-        options: ["سعد بن أبي وقاص", "عمرو بن العاص", "حمزة بن عبد المطلب", "خالد بن الوليد"],
+        options: [
+          "سعد بن أبي وقاص",
+          "عمرو بن العاص",
+          "حمزة بن عبد المطلب",
+          "خالد بن الوليد",
+        ],
         correctIndex: 3,
       },
       {
@@ -165,13 +190,23 @@ export const LEVELS = [
       {
         id: "e27",
         text: "شو معنى OOP؟",
-        options: ["برمجة قواعد البيانات", "برمجة الشبكات", "برمجة الواجهات", "البرمجة كائنية التوجه"],
+        options: [
+          "برمجة قواعد البيانات",
+          "برمجة الشبكات",
+          "برمجة الواجهات",
+          "البرمجة كائنية التوجه",
+        ],
         correctIndex: 3,
       },
       {
         id: "e28",
         text: "شو معنى API؟",
-        options: ["نظام تشغيل", "واجهة برمجة التطبيقات", "لغة برمجة", "قاعدة بيانات"],
+        options: [
+          "نظام تشغيل",
+          "واجهة برمجة التطبيقات",
+          "لغة برمجة",
+          "قاعدة بيانات",
+        ],
         correctIndex: 1,
       },
       {
@@ -189,7 +224,12 @@ export const LEVELS = [
       {
         id: "e31",
         text: "شو معنى HTML؟",
-        options: ["High Text Machine Language", "HyperText Markup Language", "Home Tool Markup Language", "Hyper Transfer Mark Language"],
+        options: [
+          "High Text Machine Language",
+          "HyperText Markup Language",
+          "Home Tool Markup Language",
+          "Hyper Transfer Mark Language",
+        ],
         correctIndex: 1,
       },
       {
@@ -201,7 +241,12 @@ export const LEVELS = [
       {
         id: "e33",
         text: "شو معنى UI؟",
-        options: ["أمان التطبيق", "سرعة التطبيق", "قاعدة البيانات", "واجهة المستخدم"],
+        options: [
+          "أمان التطبيق",
+          "سرعة التطبيق",
+          "قاعدة البيانات",
+          "واجهة المستخدم",
+        ],
         correctIndex: 3,
       },
       {
@@ -222,7 +267,7 @@ export const LEVELS = [
     id: "medium",
     name: "متوسط",
     points: 20,
-    seconds: 12,
+    seconds: 25,
     questions: [
       {
         id: "m1",
@@ -275,31 +320,56 @@ export const LEVELS = [
       {
         id: "m9",
         text: "مين الصحابي الملقّب بأمين هذه الأمة؟",
-        options: ["سعد بن أبي وقاص", "أبو عبيدة بن الجراح", "طلحة بن عبيد الله", "عبد الرحمن بن عوف"],
+        options: [
+          "سعد بن أبي وقاص",
+          "أبو عبيدة بن الجراح",
+          "طلحة بن عبيد الله",
+          "عبد الرحمن بن عوف",
+        ],
         correctIndex: 1,
       },
       {
         id: "m10",
         text: "مين الصحابي الملقّب بحبر الأمة؟",
-        options: ["أنس بن مالك", "عبد الله بن عباس", "أبو ذر الغفاري", "عبد الله بن عمر"],
+        options: [
+          "أنس بن مالك",
+          "عبد الله بن عباس",
+          "أبو ذر الغفاري",
+          "عبد الله بن عمر",
+        ],
         correctIndex: 1,
       },
       {
         id: "m11",
         text: "مين الصحابي اللي أكثر من روى الحديث؟",
-        options: ["جابر بن عبد الله", "أنس بن مالك", "أبو هريرة", "عبد الله بن عمر"],
+        options: [
+          "جابر بن عبد الله",
+          "أنس بن مالك",
+          "أبو هريرة",
+          "عبد الله بن عمر",
+        ],
         correctIndex: 2,
       },
       {
         id: "m12",
         text: "مين الصحابي اللي كُلّف بجمع القرآن بعهد أبي بكر؟",
-        options: ["معاذ بن جبل", "عبد الله بن مسعود", "زيد بن ثابت", "أبي بن كعب"],
+        options: [
+          "معاذ بن جبل",
+          "عبد الله بن مسعود",
+          "زيد بن ثابت",
+          "أبي بن كعب",
+        ],
         correctIndex: 2,
       },
       {
         id: "m13",
         text: "مين الصحابي اللي أشار بحفر الخندق؟",
-        options: ["بلال بن رباح", "سلمان الفارسي", "أبو ذر الغفاري", "خالد بن الوليد"],
+        options: [
+          "بلال بن رباح",
+          "سلمان الفارسي",
+          "أبو ذر الغفاري",
+          "خالد بن الوليد",
+        ],
         correctIndex: 1,
       },
       {
@@ -311,19 +381,34 @@ export const LEVELS = [
       {
         id: "m15",
         text: "مين الصحابي اللي كان سبب إسلامه سماع سورة طه عند أخته؟",
-        options: ["عمرو بن العاص", "أبو سفيان", "خالد بن الوليد", "عمر بن الخطاب"],
+        options: [
+          "عمرو بن العاص",
+          "أبو سفيان",
+          "خالد بن الوليد",
+          "عمر بن الخطاب",
+        ],
         correctIndex: 3,
       },
       {
         id: "m16",
         text: "مين من أوائل من أسلم من الصبيان وهو ابن عم النبي ﷺ؟",
-        options: ["عبد الله بن عباس", "زيد بن حارثة", "الزبير بن العوام", "علي بن أبي طالب"],
+        options: [
+          "عبد الله بن عباس",
+          "زيد بن حارثة",
+          "الزبير بن العوام",
+          "علي بن أبي طالب",
+        ],
         correctIndex: 3,
       },
       {
         id: "m17",
         text: "مين اللاعب الأكتر فوزاً بالكرة الذهبية؟",
-        options: ["ميشيل بلاتيني", "كريستيانو رونالدو", "يوهان كرويف", "ليونيل ميسي"],
+        options: [
+          "ميشيل بلاتيني",
+          "كريستيانو رونالدو",
+          "يوهان كرويف",
+          "ليونيل ميسي",
+        ],
         correctIndex: 3,
       },
       {
@@ -371,13 +456,23 @@ export const LEVELS = [
       {
         id: "m25",
         text: "مين حارس إيطاليا اللي فاز بكأس العالم 2006؟",
-        options: ["باولو مالديني", "أندريا بيرلو", "إيكر كاسياس", "جانلويجي بوفون"],
+        options: [
+          "باولو مالديني",
+          "أندريا بيرلو",
+          "إيكر كاسياس",
+          "جانلويجي بوفون",
+        ],
         correctIndex: 3,
       },
       {
         id: "m26",
         text: "شو معنى مبدأ DRY بالبرمجة؟",
-        options: ["اكتب الكود بسرعة", "استخدم تعليقات أكتر", "احذف الكود القديم", "لا تكرّر الكود"],
+        options: [
+          "اكتب الكود بسرعة",
+          "استخدم تعليقات أكتر",
+          "احذف الكود القديم",
+          "لا تكرّر الكود",
+        ],
         correctIndex: 3,
       },
       {
@@ -395,7 +490,12 @@ export const LEVELS = [
       {
         id: "m29",
         text: "شو معنى CRUD؟",
-        options: ["Connect, Read, Upload, Deploy", "Create, Read, Update, Delete", "Create, Run, Undo, Delete", "Copy, Run, Update, Debug"],
+        options: [
+          "Connect, Read, Upload, Deploy",
+          "Create, Read, Update, Delete",
+          "Create, Run, Undo, Delete",
+          "Copy, Run, Update, Debug",
+        ],
         correctIndex: 1,
       },
       {
@@ -407,13 +507,23 @@ export const LEVELS = [
       {
         id: "m31",
         text: "شو معنى SQL؟",
-        options: ["Structured Query Language", "System Query Logic", "Simple Question Language", "Standard Quick Language"],
+        options: [
+          "Structured Query Language",
+          "System Query Logic",
+          "Simple Question Language",
+          "Standard Quick Language",
+        ],
         correctIndex: 0,
       },
       {
         id: "m32",
         text: "أي مبدأ من SOLID بيقول إنه الكلاس لازم يكون إله مسؤولية وحدة؟",
-        options: ["Liskov Substitution", "Open/Closed", "Single Responsibility", "Dependency Inversion"],
+        options: [
+          "Liskov Substitution",
+          "Open/Closed",
+          "Single Responsibility",
+          "Dependency Inversion",
+        ],
         correctIndex: 2,
       },
       {
@@ -428,7 +538,7 @@ export const LEVELS = [
     id: "hard",
     name: "صعب",
     points: 30,
-    seconds: 10,
+    seconds: 20,
     questions: [
       {
         id: "h1",
@@ -487,49 +597,89 @@ export const LEVELS = [
       {
         id: "h10",
         text: "مين الصحابي الملقّب بذي الشهادتين؟",
-        options: ["زيد بن ثابت", "خزيمة بن ثابت", "سعد بن معاذ", "أبو أيوب الأنصاري"],
+        options: [
+          "زيد بن ثابت",
+          "خزيمة بن ثابت",
+          "سعد بن معاذ",
+          "أبو أيوب الأنصاري",
+        ],
         correctIndex: 1,
       },
       {
         id: "h11",
         text: "مين الصحابي الملقّب بحواري رسول الله ﷺ؟",
-        options: ["أبو عبيدة بن الجراح", "طلحة بن عبيد الله", "سعد بن أبي وقاص", "الزبير بن العوام"],
+        options: [
+          "أبو عبيدة بن الجراح",
+          "طلحة بن عبيد الله",
+          "سعد بن أبي وقاص",
+          "الزبير بن العوام",
+        ],
         correctIndex: 3,
       },
       {
         id: "h12",
         text: "مين الصحابي الملقّب بذي الجناحين؟",
-        options: ["جعفر بن أبي طالب", "زيد بن حارثة", "عبد الله بن رواحة", "حمزة بن عبد المطلب"],
+        options: [
+          "جعفر بن أبي طالب",
+          "زيد بن حارثة",
+          "عبد الله بن رواحة",
+          "حمزة بن عبد المطلب",
+        ],
         correctIndex: 0,
       },
       {
         id: "h13",
         text: "مين الصحابي اللي فتح مصر؟",
-        options: ["خالد بن الوليد", "عمرو بن العاص", "أبو عبيدة بن الجراح", "سعد بن أبي وقاص"],
+        options: [
+          "خالد بن الوليد",
+          "عمرو بن العاص",
+          "أبو عبيدة بن الجراح",
+          "سعد بن أبي وقاص",
+        ],
         correctIndex: 1,
       },
       {
         id: "h14",
         text: "مين الصحابي اللي أرسله النبي ﷺ بكتابه لهرقل ملك الروم؟",
-        options: ["عبد الله بن حذافة السهمي", "حاطب بن أبي بلتعة", "عمرو بن أمية الضمري", "دحية الكلبي"],
+        options: [
+          "عبد الله بن حذافة السهمي",
+          "حاطب بن أبي بلتعة",
+          "عمرو بن أمية الضمري",
+          "دحية الكلبي",
+        ],
         correctIndex: 3,
       },
       {
         id: "h15",
         text: "مين الصحابية الملقّبة بذات النطاقين؟",
-        options: ["عائشة بنت أبي بكر", "فاطمة الزهراء", "أسماء بنت أبي بكر", "أم سلمة"],
+        options: [
+          "عائشة بنت أبي بكر",
+          "فاطمة الزهراء",
+          "أسماء بنت أبي بكر",
+          "أم سلمة",
+        ],
         correctIndex: 2,
       },
       {
         id: "h16",
         text: "مين الصحابي الملقّب بسيد الشهداء؟",
-        options: ["جعفر بن أبي طالب", "عبد الله بن جحش", "مصعب بن عمير", "حمزة بن عبد المطلب"],
+        options: [
+          "جعفر بن أبي طالب",
+          "عبد الله بن جحش",
+          "مصعب بن عمير",
+          "حمزة بن عبد المطلب",
+        ],
         correctIndex: 3,
       },
       {
         id: "h17",
         text: "مين هدّاف كأس العالم 2022؟",
-        options: ["خوليان ألفاريز", "ليونيل ميسي", "أوليفييه جيرو", "كيليان مبابي"],
+        options: [
+          "خوليان ألفاريز",
+          "ليونيل ميسي",
+          "أوليفييه جيرو",
+          "كيليان مبابي",
+        ],
         correctIndex: 3,
       },
       {
@@ -541,7 +691,12 @@ export const LEVELS = [
       {
         id: "h19",
         text: "مين المدرب الأسكتلندي الأسطوري لمانشستر يونايتد؟",
-        options: ["بيب غوارديولا", "أليكس فيرغسون", "جوزيه مورينيو", "أرسين فينغر"],
+        options: [
+          "بيب غوارديولا",
+          "أليكس فيرغسون",
+          "جوزيه مورينيو",
+          "أرسين فينغر",
+        ],
         correctIndex: 1,
       },
       {
@@ -559,7 +714,12 @@ export const LEVELS = [
       {
         id: "h22",
         text: "مين الهدّاف التاريخي لدوري أبطال أوروبا؟",
-        options: ["ليونيل ميسي", "روبرت ليفاندوفسكي", "كريستيانو رونالدو", "كريم بنزيما"],
+        options: [
+          "ليونيل ميسي",
+          "روبرت ليفاندوفسكي",
+          "كريستيانو رونالدو",
+          "كريم بنزيما",
+        ],
         correctIndex: 2,
       },
       {
@@ -577,7 +737,12 @@ export const LEVELS = [
       {
         id: "h25",
         text: "شو الحرف O بمبادئ SOLID؟",
-        options: ["Open/Closed Principle", "Original Object", "Object Oriented", "Optimized Output"],
+        options: [
+          "Open/Closed Principle",
+          "Original Object",
+          "Object Oriented",
+          "Optimized Output",
+        ],
         correctIndex: 0,
       },
       {
@@ -607,7 +772,12 @@ export const LEVELS = [
       {
         id: "h30",
         text: "شو معنى CI/CD؟",
-        options: ["Continuous Integration / Continuous Delivery", "Client Interface / Client Data", "Code Inspection / Code Debug", "Central Integration / Central Deployment"],
+        options: [
+          "Continuous Integration / Continuous Delivery",
+          "Client Interface / Client Data",
+          "Code Inspection / Code Debug",
+          "Central Integration / Central Deployment",
+        ],
         correctIndex: 0,
       },
       {
@@ -619,7 +789,12 @@ export const LEVELS = [
       {
         id: "h32",
         text: "شو معنى REST بالـ API؟",
-        options: ["Resource Execution Standard Tool", "Real-time State Token", "Remote Server Transfer", "Representational State Transfer"],
+        options: [
+          "Resource Execution Standard Tool",
+          "Real-time State Token",
+          "Remote Server Transfer",
+          "Representational State Transfer",
+        ],
         correctIndex: 3,
       },
     ],
