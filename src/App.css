@@ -1,38 +1,103 @@
-.App {
-  text-align: center;
+html,
+body {
+  margin: 0;
+  overflow-x: hidden;
 }
 
-.App-logo {
-  height: 40vmin;
+body {
+  background-color: #0f0a1f;
+  color: #fff;
+  font-family: "A", sans-serif;
+}
+
+/* كرتين ضوء ملونين بالخلفية */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  filter: blur(110px);
+  opacity: 0.45;
+  z-index: 0;
   pointer-events: none;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+body::before {
+  background: #7c5cff;
+  top: -120px;
+  right: -120px;
+  animation: float 14s ease-in-out infinite;
+}
+body::after {
+  background: #e024bd;
+  bottom: -140px;
+  left: -120px;
+  animation: float 18s ease-in-out infinite reverse;
 }
 
-.App-header {
-  background-color: #282c34;
+.App {
+  position: relative;
+  z-index: 1;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  direction: rtl;
+  padding: 16px;
+  box-sizing: border-box;
 }
 
-.App-link {
-  color: #61dafb;
+/* حركة الكرات */
+@keyframes float {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(40px, 30px);
+  }
 }
 
-@keyframes App-logo-spin {
+/* حركة دخول الشاشة */
+@keyframes popIn {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: translateY(16px) scale(0.97);
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* شريط الوقت */
+@keyframes shrink {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+/* لمن عنده إعداد "تقليل الحركة" بجهازه */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+/* هزّة زر الجواب الغلط */
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
   }
 }
