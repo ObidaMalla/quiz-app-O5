@@ -12,7 +12,7 @@ export const LEVELS = [
         options: ["حلب", "دمشق", "حمص", "اللاذقية"],
         correctIndex: 1,
       },
-      {
+    /*  {
         id: "e2",
         text: "كم عدد أيام الأسبوع؟",
         options: ["7", "6", "9", "8"],
@@ -35,7 +35,7 @@ export const LEVELS = [
         text: "كم عدد حروف الأبجدية العربية؟",
         options: ["26", "28", "30", "32"],
         correctIndex: 1,
-      },
+      },*/
     ],
   },
   {
@@ -50,7 +50,7 @@ export const LEVELS = [
         options: ["أوساكا", "طوكيو", "كيوتو", "سابورو"],
         correctIndex: 1,
       },
-      {
+   /*   {
         id: "m2",
         text: "مين رسم لوحة الموناليزا؟",
         options: ["بيكاسو", "فان غوخ", "دافنشي", "مايكل أنجلو"],
@@ -73,7 +73,7 @@ export const LEVELS = [
         text: "بأي سنة بدأت الحرب العالمية الثانية؟",
         options: ["1914", "1939", "1945", "1929"],
         correctIndex: 1,
-      },
+      },*/
     ],
   },
   {
@@ -93,7 +93,7 @@ export const LEVELS = [
         ],
         correctIndex: 0,
       },
-      {
+     /* {
         id: "h2",
         text: "شو أصغر عدد أولي؟",
         options: ["0", "1", "2", "3"],
@@ -111,8 +111,8 @@ export const LEVELS = [
         options: ["إديسون", "تسلا", "غراهام بيل", "ماركوني"],
         correctIndex: 2,
       },
-      {
-        id: "h5",
+      
+    /*{}    id: "h5",
         text: "شو أسرع حيوان بري؟",
         options: ["الأسد", "الفهد", "الغزال", "الحصان"],
         correctIndex: 1,
@@ -133,7 +133,7 @@ export const LEVELS = [
           "hook in react",
         ],
         correctIndex: 0,
-      },
-    ],
-  },
+      },*/
+    ]
+  }
 ];
