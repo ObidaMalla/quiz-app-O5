@@ -12,25 +12,38 @@ import { titleSx, cardSx, getLevelColor } from "../styles";
 import { LEVELS } from "../data/questions";
 import { shuffleLevels } from "../utils/shuffle";
 
+//فصل الاسئلة
+import { CATEGORIES } from "../data/categories";
+
 // الحد الأقصى لطول الاسم (منحطه بمتغيّر حتى نغيّره من مكان واحد)
 const MAX_NAME = 15;
-
 
 export default function StartScreen() {
   const { dispatch } = useQuiz();
   const [name, setName] = useLocalStorage("quiz-player-name", "");
   const [best] = useLocalStorage("quiz-best-score", 0);
 
-  // مجموع كل الأسئلة بكل المستويات
-  const total = LEVELS.reduce((sum, level) => sum + level.questions.length, 0);
+  // نوع واحد بس بكل مرة (بالأول أول نوع بالقائمة)
+  const [category, setCategory] = useState(CATEGORIES[0].id);
+
+  // كم سؤال متاح من النوع المختار (بدل مجموع كل الأسئلة)
+  const available = LEVELS.reduce(
+    (sum, level) =>
+      sum + level.questions.filter((q) => q.type === category).length,
+    0,
+  );
+
   // أقل عدد: سؤال واحد على الأقل من كل مستوى
   const min = LEVELS.length;
 
-  // كم سؤال بدو اللاعب (بالأول: كلهم)
-  const [count, setCount] = useState(total);
+  // كم سؤال بدو اللاعب (بالأول: 10)
+  const [count, setCount] = useState(10);
 
-  // أزرار سريعة: بس الأرقام اللي بتناسب حجم البنك
-  const quickCounts = [10, 25, 50].filter((n) => n >= min && n < total);
+  // العدد اللي منستخدمه فعلياً: ما بيزيد عن المتاح من النوع المختار
+  const safeCount = Math.min(count, available);
+
+  // أزرار سريعة: بس الأرقام اللي بتناسب عدد الأسئلة المتاح
+  const quickCounts = [10, 25, 50].filter((n) => n >= min && n < available);
 
   return (
     <Paper elevation={0} sx={cardSx}>
@@ -78,7 +91,8 @@ export default function StartScreen() {
         }}
       >
         {LEVELS.map((level) => {
-const color = getLevelColor(level.id);          return (
+          const color = getLevelColor(level.id);
+          return (
             <div
               key={level.id}
               style={{
@@ -110,6 +124,29 @@ const color = getLevelColor(level.id);          return (
         sx={{ mb: 3 }}
       />
 
+      {/* اختيار النوع (واحد بس) */}
+      <Typography sx={{ mb: 1 }}>النوع</Typography>
+      <div
+        style={{
+          display: "flex",
+          gap: 8,
+          justifyContent: "center",
+          flexWrap: "wrap",
+          marginBottom: 24,
+        }}
+      >
+        {CATEGORIES.map((c) => (
+          <Chip
+            key={c.id}
+            label={`${c.emoji} ${c.label}`}
+            clickable
+            color="primary"
+            variant={category === c.id ? "filled" : "outlined"}
+            onClick={() => setCategory(c.id)}
+          />
+        ))}
+      </div>
+
       {/* اختيار عدد الأسئلة */}
       <div
         style={{
@@ -120,16 +157,16 @@ const color = getLevelColor(level.id);          return (
       >
         <Typography sx={{ opacity: 0.8 }}>عدد الأسئلة</Typography>
         <Typography variant="h4" sx={{ ...titleSx }}>
-          {count}
+          {safeCount}
         </Typography>
       </div>
 
       {/* direction ltr حتى السلايدر يمشي من اليسار لليمين بشكل طبيعي */}
       <div dir="ltr" style={{ padding: "0 8px" }}>
         <Slider
-          value={count}
+          value={safeCount}
           min={min}
-          max={total}
+          max={available}
           onChange={(e, value) => setCount(value)}
         />
       </div>
@@ -149,7 +186,7 @@ const color = getLevelColor(level.id);          return (
             label={n}
             clickable
             color="primary"
-            variant={count === n ? "filled" : "outlined"}
+            variant={safeCount === n ? "filled" : "outlined"}
             onClick={() => setCount(n)}
           />
         ))}
@@ -157,8 +194,8 @@ const color = getLevelColor(level.id);          return (
           label="الكل"
           clickable
           color="primary"
-          variant={count === total ? "filled" : "outlined"}
-          onClick={() => setCount(total)}
+          variant={safeCount === available ? "filled" : "outlined"}
+          onClick={() => setCount(available)}
         />
       </div>
 
@@ -172,7 +209,7 @@ const color = getLevelColor(level.id);          return (
             type: "started",
             payload: {
               name: name.trim().slice(0, MAX_NAME),
-              levels: shuffleLevels(LEVELS, count),
+              levels: shuffleLevels(LEVELS, safeCount, [category]),
             },
           })
         }

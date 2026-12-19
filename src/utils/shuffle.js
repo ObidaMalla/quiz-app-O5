@@ -30,14 +30,23 @@ export function splitCount(count, limits) {
 
   return sizes;
 }
+export function shuffleLevels(levels, count, categories) {
+  // 1) منبقي بس الأسئلة من الأنواع المختارة، ومنشيل أي مستوى صار فاضي
+  const filtered = levels
+    .map((level) => ({
+      ...level,
+      questions: level.questions.filter((q) => categories.includes(q.type)),
+    }))
+    .filter((level) => level.questions.length > 0);
 
-export function shuffleLevels(levels, count) {
+  // 2) منقسم العدد على المستويات حسب المتاح بكل واحد
   const sizes = splitCount(
     count,
-    levels.map((level) => level.questions.length),
+    filtered.map((level) => level.questions.length),
   );
 
-  return levels.map((level, i) => ({
+  // 3) منخلط ومنقص حصة كل مستوى
+  return filtered.map((level, i) => ({
     ...level,
     questions: shuffle(level.questions).slice(0, sizes[i]),
   }));

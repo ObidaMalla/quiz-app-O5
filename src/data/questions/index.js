@@ -1,7 +1,8 @@
 import { religion } from "./religion";
 import { sports } from "./sports";
 import { programming } from "./programming";
-
+import { math } from "./math";
+import { science } from "./science";
 // نقاط ووقت كل مستوى بمكان واحد
 const LEVEL_SETTINGS = [
   { id: "easy", name: "سهل", points: 10, seconds: 30 },
@@ -10,8 +11,7 @@ const LEVEL_SETTINGS = [
 ];
 
 // اسم المفتاح هو نوع الأسئلة (لازم يطابق id بملف categories.js)
-const BANK = { religion, sports, programming };
-
+const BANK = { religion, sports, programming, math, science };
 export const LEVELS = LEVEL_SETTINGS.map((level) => ({
   ...level,
   // بنلف على كل نوع، وبنجيب أسئلة هالمستوى منه، وبنحط عليها type و id
